@@ -173,3 +173,10 @@ This is an ongoing personal learning and portfolio project. The troubleshooting 
 - Build a network simulation using Cisco Packet Tracer.
 - Develop Python scripts for basic network diagnostics.
 - Document Microsoft 365 and Active Directory scenarios.
+## Hands-on Practical Labs
+
+- [Practical Lab 01: Network Troubleshooting on macOS](Network-Troubleshooting-Lab.md)
+
+This lab demonstrates real network diagnostic testing,
+IPv4 and IPv6 configuration analysis, DNS resolution,
+latency measurement and HTTPS connectivity verification.
